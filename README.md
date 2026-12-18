@@ -8,6 +8,7 @@ Des démonstrations à essayer, du code à explorer, des méthodes à reproduire
 | La question | Démo | Code |
 | :--- | :--- | :--- |
 | Même apparence, trois réalités : que change l’élément HTML ? | [Essayer](https://edikkaweb.github.io/html-aria-agent-demo/) | [Dépôt](https://github.com/edikkaweb/html-aria-agent-demo) |
+| Deux boutons de 16 px. Un écart de 7 px suffit-il ? | [Essayer](https://www.edikka.com/bibliotheque/espacement-des-cibles-wcag#experiment) | [Dépôt](https://github.com/edikkaweb/wcag-target-spacing) |
 | « Message envoyé » : votre demande est-elle vraiment reçue ? | [Essayer](https://edikkaweb.github.io/accessible-form-demo/) | [Dépôt](https://github.com/edikkaweb/accessible-form-demo) |
 | HTML sémantique : que conservent les outils d’extraction ? | [Essayer](https://edikkaweb.github.io/semantic-html-extraction-demo/) | [Dépôt](https://github.com/edikkaweb/semantic-html-extraction-demo) |
 | Image sans dimensions : que se passe-t-il quand elle arrive ? | [Essayer](https://edikkaweb.github.io/image-layout-stability-demo/) | [Dépôt](https://github.com/edikkaweb/image-layout-stability-demo) |
