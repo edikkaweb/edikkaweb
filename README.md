@@ -5,18 +5,18 @@ Des démonstrations à essayer, du code à explorer, des méthodes à reproduire
 
 **[Explorer le laboratoire ouvert →](https://edikkaweb.github.io/)**
 
-| La question | Démo | Code |
-| :--- | :--- | :--- |
-| Même apparence, trois réalités : que change l’élément HTML ? | [Essayer](https://edikkaweb.github.io/html-aria-agent-demo/) | [Dépôt](https://github.com/edikkaweb/html-aria-agent-demo) |
-| Deux boutons de 16 px. Un écart de 7 px suffit-il ? | [Essayer](https://www.edikka.com/bibliotheque/espacement-des-cibles-wcag#experiment) | [Dépôt](https://github.com/edikkaweb/wcag-target-spacing) |
-| « Message envoyé » : votre demande est-elle vraiment reçue ? | [Essayer](https://edikkaweb.github.io/accessible-form-demo/) | [Dépôt](https://github.com/edikkaweb/accessible-form-demo) |
-| HTML sémantique : que conservent les outils d’extraction ? | [Essayer](https://edikkaweb.github.io/semantic-html-extraction-demo/) | [Dépôt](https://github.com/edikkaweb/semantic-html-extraction-demo) |
-| Image sans dimensions : que se passe-t-il quand elle arrive ? | [Essayer](https://edikkaweb.github.io/image-layout-stability-demo/) | [Dépôt](https://github.com/edikkaweb/image-layout-stability-demo) |
-| Peut-on publier ce titre ? | [Essayer](https://edikkaweb.github.io/metadata-review-demo/) | [Dépôt](https://github.com/edikkaweb/metadata-review-demo) |
-| Maillage interne : quels chemins mènent à vos pages clés ? | [Essayer](https://edikkaweb.github.io/seo-architecture-demo/) | [Dépôt](https://github.com/edikkaweb/seo-architecture-demo) |
-| Votre plan couvre-t-il vos URL importantes ? 14 absences, 31 % des clics. | [Essayer](https://edikkaweb.github.io/seo-migration-review-demo/) | [Dépôt](https://github.com/edikkaweb/seo-migration-review-demo) |
-| Votre page a changé. Votre JSON-LD aussi ? | [Essayer](https://edikkaweb.github.io/jsonld-content-consistency-demo/) | [Dépôt](https://github.com/edikkaweb/jsonld-content-consistency-demo) |
-| Une restriction robots.txt ajoutée. Un accès rouvert. | [Essayer](https://edikkaweb.github.io/robots-policy-review-demo/) | [Dépôt](https://github.com/edikkaweb/robots-policy-review-demo) |
+| Essayer sur Edikka | Sources sur GitHub |
+| :--- | :--- |
+| [Trois boutons. Combien peut-on atteindre avec Tab ?](https://www.edikka.com/bibliotheque/boutons-html-aria#experiment) | [Dépôt HTML et ARIA](https://github.com/edikkaweb/html-aria-agent-demo) |
+| [Deux boutons de 16 px. Un écart de 7 px suffit-il ?](https://www.edikka.com/bibliotheque/espacement-des-cibles-wcag#experiment) | [Dépôt WCAG 2.5.8](https://github.com/edikkaweb/wcag-target-spacing) |
+| [Sans confirmation, faut-il renvoyer le formulaire ?](https://www.edikka.com/bibliotheque/reception-formulaire#experiment) | [Dépôt Formulaire](https://github.com/edikkaweb/accessible-form-demo) |
+| [Que garde Readability quand il extrait un texte HTML ?](https://www.edikka.com/bibliotheque/extraction-html-semantique#experiment) | [Dépôt HTML sémantique](https://github.com/edikkaweb/semantic-html-extraction-demo) |
+| [Pourquoi le texte saute-t-il au chargement d’une image ?](https://www.edikka.com/bibliotheque/stabilite-des-images#experiment) | [Dépôt Stabilité visuelle](https://github.com/edikkaweb/image-layout-stability-demo) |
+| [Peut-on publier ce titre proposé par l’IA ?](https://www.edikka.com/bibliotheque/validation-des-titres#experiment) | [Dépôt Titres SEO](https://github.com/edikkaweb/metadata-review-demo) |
+| [Que change la suppression d’un lien interne ?](https://www.edikka.com/bibliotheque/chemins-de-maillage#experiment) | [Dépôt Maillage interne](https://github.com/edikkaweb/seo-architecture-demo) |
+| [Zéro boucle de redirection. Peut-on migrer le site ?](https://www.edikka.com/bibliotheque/controle-migration-seo#experiment) | [Dépôt Migration SEO](https://github.com/edikkaweb/seo-migration-review-demo) |
+| [Votre page a changé. Votre JSON-LD aussi ?](https://www.edikka.com/bibliotheque/concordance-json-ld#experiment) | [Dépôt JSON-LD](https://github.com/edikkaweb/jsonld-content-consistency-demo) |
+| [Une règle robots.txt peut-elle rouvrir un accès ?](https://www.edikka.com/bibliotheque/comparaison-robots-txt#experiment) | [Dépôt robots.txt](https://github.com/edikkaweb/robots-policy-review-demo) |
 
 Chaque projet donne accès à sa méthode, à ses sources et à ses tests.
 
