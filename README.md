@@ -12,6 +12,7 @@ Des démonstrations à essayer, du code à explorer, des méthodes à reproduire
 | [Sans confirmation, faut-il renvoyer le formulaire ?](https://www.edikka.com/bibliotheque/reception-formulaire#experiment) | [Dépôt Formulaire](https://github.com/edikkaweb/accessible-form-demo) |
 | [Aucun reçu après le clic sur « Payer ». Faut-il réessayer ?](https://www.edikka.com/bibliotheque/paiement-accessible-eaa#experiment) | [Dépôt Paiement accessible](https://github.com/edikkaweb/accessible-checkout-eaa) |
 | [Une seconde suffit-elle pour lire 22 caractères ?](https://www.edikka.com/bibliotheque/accessibilite-video-rgaa#sous-titres) | [Dépôt Accessibilité vidéo](https://github.com/edikkaweb/video-accessibility-lab) |
+| [Léa clique avant Sam. Qui obtient la dernière place ?](https://www.edikka.com/bibliotheque/front-end-et-back-end#experiment) | [Dépôt Front-end et back-end](https://github.com/edikkaweb/booking-race-lab) |
 | [Que garde Readability quand il extrait un texte HTML ?](https://www.edikka.com/bibliotheque/extraction-html-semantique#experiment) | [Dépôt HTML sémantique](https://github.com/edikkaweb/semantic-html-extraction-demo) |
 | [Pourquoi le texte saute-t-il au chargement d’une image ?](https://www.edikka.com/bibliotheque/stabilite-des-images#experiment) | [Dépôt Stabilité visuelle](https://github.com/edikkaweb/image-layout-stability-demo) |
 | [Peut-on publier ce titre proposé par l’IA ?](https://www.edikka.com/bibliotheque/validation-des-titres#experiment) | [Dépôt Titres SEO](https://github.com/edikkaweb/metadata-review-demo) |
